@@ -1,0 +1,84 @@
+body {
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 100%;
+    background-image: url(images/memoryBack.jpg);
+    width: 750px;  
+    margin: 0 auto;
+    padding: 0 2em 1em;
+}
+header,main{
+    background-color: aliceblue;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+}
+header{
+    margin-top: 25px;
+    margin-bottom: .5em;
+    text-align: center;
+}
+.logo{
+    height: 170px;
+    width: auto;
+}
+header img{
+    padding-top: 10px;
+    height: 150px;
+    width: auto;
+}
+header p{
+    font-size: 20px;
+    padding-top: 20px;
+}
+h1 { 
+    font-size: 2em;
+    color: rgba(29, 6, 131, 0.866);
+    margin-bottom: .5em;
+    text-align: center;
+   font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+#new_game a{
+  text-decoration: none;
+  border: 1px solid #9d213e;
+  background: #9d213e;
+    color: #fff;
+    margin-left: 10px;
+}
+label {
+    float: left;
+    width: 8em;
+}
+input, select { 
+    width: 10em;
+    margin-right: 1em;
+    margin-bottom: 1em;
+}
+input[type=checkbox] { 
+    width: 2em;
+}
+header p {
+	margin: 0 2em 1em 0;
+}
+#new_game, #player, #high_score, #correct {
+	float: left;
+}
+#cards img {
+    height: 100px;
+    width: 80px;
+    padding-right: 5px;
+    padding-bottom: 3px;
+    float: left; 
+}
+.clear {
+    clear: both;
+}
+.message{
+color: red;
+}
+div #cards{
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    margin: auto;
+  
+}
